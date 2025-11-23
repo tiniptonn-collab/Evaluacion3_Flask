@@ -1,0 +1,39 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background: #f3f3f3;
+}
+
+.menu {
+    margin-top: 40px;
+}
+
+.boton {
+    display: inline-block;
+    padding: 15px 25px;
+    background: #1976d2;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 10px;
+}
+
+form {
+    width: 300px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, button {
+    padding: 10px;
+    font-size: 16px;
+}
+
+button {
+    background: #388e3c;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
